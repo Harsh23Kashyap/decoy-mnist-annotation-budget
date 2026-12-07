@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "title": "Right for the Right Reasons: Training Differentiable Models by Constraining their Explanations",
+    "version": "arXiv 1703.03717v2",
+    "url": "https://arxiv.org/abs/1703.03717v2",
+    "pdf_sha256": "b810cd0ea46cd2b577886e4786caac26ab9400003120da695c427c14290b7a5d"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "1.1 Related Work",
+    "1.2 Background: Input gradient explanations",
+    "2 Our Approach",
+    "2.1 Constraining explanations in the loss function",
+    "2.2 Find-another-explanation",
+    "3 Empirical Evaluation (setup paragraph)",
+    "3.1 Toy Color Dataset",
+    "3.2 Real-world Datasets (Decoy MNIST in full, Iris-Cancer and 20 Newsgroups text)",
+    "3.3 Limitations",
+    "4 Conclusions and Future Work",
+    "Appendix A Cross-Validation",
+    "Appendix B Learning with Less Data",
+    "Appendix C Longer 20 Newsgroups Examples (caption only)"
+  ],
+  "pages_total": 9,
+  "pages_read": 8,
+  "pages_skimmed": 1,
+  "pages_note": "Read from the LaTeX source: pages 1 to 7 and 9. Page 8 (references) skimmed. Page mapping checked with pdftotext.",
+  "figures_total": 13,
+  "figures_inspected": [
+    "Figure 9 (mnist-confounds.png): Decoy MNIST test accuracy for A=0, full A, baseline; inspected as image",
+    "Figure 10 (mnist-fae.png): find-another-explanation accuracy by iteration for three lambda_1 values; inspected as image",
+    "Figure 11 (mnist-crossval.png): accuracy against lambda_1 on Decoy MNIST; inspected as image",
+    "Table 1: LIME and gradient runtimes per explanation; read from source",
+    "Figures 1 to 8 and 12 to 13: captions read from source, images not inspected"
+  ],
+  "code": {
+    "repo": "https://github.com/dtak/rrr",
+    "commit": "d83a16ee4a989ba47ef1b1a43acc5f528a899b1f",
+    "license": "MIT",
+    "files_read": [
+      {"path": "LICENSE", "lines": 21},
+      {"path": "README.md", "lines": 41},
+      {"path": "rrr/decoy_mnist.py", "lines": 103},
+      {"path": "rrr/multilayer_perceptron.py", "lines": 151},
+      {"path": "experiments/Decoy MNIST.ipynb (6 of 21 code cells: training, scoring and accuracy cells with their saved outputs)", "lines": 57}
+    ]
+  },
+  "excluded": [
+    {"path": "rrr/local_linear_explanation.py", "reason": "imported by the MLP module for explanation display; fit and score do not call it"},
+    {"path": "rrr/toy_colors.py", "reason": "fallback dataset only; not on the Decoy MNIST path"},
+    {"path": "rrr/iris_cancer.py", "reason": "not on the reproduced path"},
+    {"path": "rrr/tensorflow_perceptron.py", "reason": "not used by the Decoy MNIST notebook"},
+    {"path": "bin/", "reason": "batch scripts for other figures"},
+    {"path": "experiments/ (other notebooks, figure_grid.py, word_table.py)", "reason": "other datasets and plotting"}
+  ],
+  "open_questions": [
+    "Section 3.2 text gives 55% test accuracy for A=0 on Decoy MNIST; the released notebook output is 0.5155 and the Figure 9 bar sits near 0.52. Which run produced the 55% figure?",
+    "No random seed is set in rrr/decoy_mnist.py or in MultilayerPerceptron.fit, so swatch corners, test swatch shades and weight initialization change on every run; the released numbers are single runs.",
+    "MNIST license not confirmed, and the original download URL now lists no files.",
+    "Which autograd release the code ran on: three imports in rrr/multilayer_perceptron.py moved in later autograd releases."
+  ]
+}

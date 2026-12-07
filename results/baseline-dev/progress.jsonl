@@ -1,0 +1,3 @@
+{"condition": "A0", "seconds": 4.35, "steps": 632, "train_accuracy": 0.9295, "dev_accuracy": 0.7552, "dev_n": 5000, "corner_weight_ms": 0.5463279549557483, "other_weight_ms": 0.4295357720791034}
+{"condition": "fullA", "seconds": 4.8, "steps": 632, "train_accuracy": 0.39415, "dev_accuracy": 0.401, "dev_n": 5000, "corner_weight_ms": 0.3581310875665583, "other_weight_ms": 0.43500175453333806}
+{"condition": "baseline", "seconds": 4.2, "steps": 632, "train_accuracy": 0.88815, "dev_accuracy": 0.8858, "dev_n": 5000, "corner_weight_ms": 0.05384766206330764, "other_weight_ms": 0.43269204525455396}

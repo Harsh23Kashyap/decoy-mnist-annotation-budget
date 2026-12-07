@@ -1,0 +1,27 @@
+{
+ "pairs": [
+  {"name": "light primary text on paper", "fg": "#22252a", "bg": "#f5f6f3", "kind": "text"},
+  {"name": "light primary text on surface", "fg": "#22252a", "bg": "#fcfcfa", "kind": "text"},
+  {"name": "light secondary text on paper", "fg": "#474c54", "bg": "#f5f6f3", "kind": "text"},
+  {"name": "light muted text on paper", "fg": "#5c6169", "bg": "#f5f6f3", "kind": "text"},
+  {"name": "light muted text on surface", "fg": "#5c6169", "bg": "#fcfcfa", "kind": "text"},
+  {"name": "light accent text on paper", "fg": "#7e6200", "bg": "#f5f6f3", "kind": "text"},
+  {"name": "light accent text on surface", "fg": "#7e6200", "bg": "#fcfcfa", "kind": "text"},
+  {"name": "light accent button text", "fg": "#ffffff", "bg": "#7e6200", "kind": "text"},
+  {"name": "light control border on paper", "fg": "#7b8088", "bg": "#f5f6f3", "kind": "ui"},
+  {"name": "light chart accent line on surface", "fg": "#7e6200", "bg": "#fcfcfa", "kind": "ui"},
+  {"name": "light chart grey square on surface", "fg": "#5c6169", "bg": "#fcfcfa", "kind": "ui"},
+  {"name": "dark primary text on page", "fg": "#e9e7e2", "bg": "#16181b", "kind": "text"},
+  {"name": "dark primary text on surface", "fg": "#e9e7e2", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark secondary text on page", "fg": "#c6c3bc", "bg": "#16181b", "kind": "text"},
+  {"name": "dark muted text on page", "fg": "#a7a49e", "bg": "#16181b", "kind": "text"},
+  {"name": "dark muted text on surface", "fg": "#a7a49e", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark accent text on page", "fg": "#d9b04a", "bg": "#16181b", "kind": "text"},
+  {"name": "dark accent text on surface", "fg": "#d9b04a", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark accent button text", "fg": "#16181b", "bg": "#d9b04a", "kind": "text"},
+  {"name": "dark control border on page", "fg": "#8a8780", "bg": "#16181b", "kind": "ui"},
+  {"name": "dark chart grey square on surface", "fg": "#a7a49e", "bg": "#1f2226", "kind": "ui"},
+  {"name": "plate corner guide on image field", "fg": "#e8b440", "bg": "#101112", "kind": "ui"},
+  {"name": "plate caption on image field", "fg": "#e9e7e2", "bg": "#101112", "kind": "text"}
+ ]
+}

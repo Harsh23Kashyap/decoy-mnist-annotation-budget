@@ -1,0 +1,129 @@
+{
+ "label": "clean rerun",
+ "environment": "existing locked venv environment/.venv (Python 3.12.13, built earlier from environment/uv.lock), not rebuilt; env -i with PATH and HOME only; child processes run with python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX and XDG_CACHE_HOME set to directories that do not exist",
+ "deviation_from_protocol": "PROTOCOL.md (Rerun tolerance) asks for a fresh virtual environment built from environment/uv.lock; this stage used the same locked environment without a new build, as the stage instructions required. A fresh-venv rerun is unrun.",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i PATH=/usr/bin:/bin HOME=/tmp ./environment/.venv/bin/python -B ./validate/rerun_clean.py",
+  "environment/.venv/bin/python -B validate/compare_rerun.py"
+ ],
+ "scope": "seed 1, arms A0, rrr and aug (PROTOCOL.md, Rerun tolerance); seeds 2 and 3 not rerun",
+ "compared": [
+  "seed1.accuracy.A0",
+  "seed1.accuracy.rrr",
+  "seed1.accuracy.aug",
+  "seed1.difference",
+  "seed1.contribution"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "receipt seconds",
+  "progress timestamps"
+ ],
+ "tolerances": {
+  "seed1.accuracy.A0": 0.002,
+  "seed1.accuracy.rrr": 0.002,
+  "seed1.accuracy.aug": 0.002,
+  "seed1.difference": 0.004,
+  "seed1.contribution": "exact"
+ },
+ "matched": true,
+ "differences": [],
+ "values": {
+  "original": {
+   "accuracy": {
+    "A0": 0.543,
+    "rrr": 0.9374,
+    "aug": 0.7626
+   },
+   "difference": 0.1748,
+   "ci95": [
+    0.16339000650012456,
+    0.18620999349987546
+   ],
+   "discordant": 1000,
+   "ratio": {
+    "A0": 1.386334991294998,
+    "rrr": 0.07825346056149265,
+    "aug": 1.1702342426145969
+   },
+   "train_accuracy": {
+    "A0": 0.99768,
+    "rrr": 0.99546,
+    "aug": 0.99598
+   },
+   "contribution": {
+    "gain_rule": true,
+    "ratio_rule": true,
+    "reversed_rule": false,
+    "tie_rule": false,
+    "above_floor": true
+   }
+  },
+  "rerun": {
+   "accuracy": {
+    "A0": 0.543,
+    "rrr": 0.9374,
+    "aug": 0.7626
+   },
+   "difference": 0.1748,
+   "ci95": [
+    0.16339000650012456,
+    0.18620999349987546
+   ],
+   "discordant": 1000,
+   "ratio": {
+    "A0": 1.386334991294998,
+    "rrr": 0.07825346056149265,
+    "aug": 1.1702342426145969
+   },
+   "train_accuracy": {
+    "A0": 0.99768,
+    "rrr": 0.99546,
+    "aug": 0.99598
+   },
+   "contribution": {
+    "gain_rule": true,
+    "ratio_rule": true,
+    "reversed_rule": false,
+    "tie_rule": false,
+    "above_floor": true
+   }
+  }
+ },
+ "not_in_match_rule": {
+  "identical_predictions_of_5000": {
+   "A0": 5000,
+   "rrr": 5000,
+   "aug": 5000
+  },
+  "corner_ratio_identical": {
+   "A0": true,
+   "rrr": true,
+   "aug": true
+  },
+  "caches_off_confirmed": true,
+  "sanity": [
+   {
+    "name": "rerun A0: protocol cohort, MNIST labels and annotated rows",
+    "ok": true
+   },
+   {
+    "name": "rerun rrr: protocol cohort, MNIST labels and annotated rows",
+    "ok": true
+   },
+   {
+    "name": "rerun aug: protocol cohort, MNIST labels and annotated rows",
+    "ok": true
+   }
+  ]
+ },
+ "inputs": {
+  "results/extension/seed1-A0.npz": "66fb25e26ea6a8f16b3d5b09e0cdd6e9d444e1f000888619cf048da953e4f4b6",
+  "results/extension/seed1-rrr.npz": "67fdde6eaace6d372403f7e22abb5c025cbf4e45d9fbe1475caacbefd44c5d08",
+  "results/extension/seed1-aug.npz": "3496cce247dee0b2f0d52947543ad8a018f73197c4716602aa4949f14be5a7b8",
+  "results/rerun-clean/seed1-A0.npz": "9878f89df9f206522a0adfa5ac334903f40936b999eddb47d80b04f05756d812",
+  "results/rerun-clean/seed1-rrr.npz": "18e845eea5202fd5dbf0abc9792f9c929da631962637bedaf446c68af9257e41",
+  "results/rerun-clean/seed1-aug.npz": "bc841ecae6520ecdcb2e3f2e1ab07f1f06df4e26faadb990460c9ccd53290d25",
+  "results/rerun-clean/run.json": "8c9eb5ecfe559d350310951aef8ded0c4d4c6907fbe84b9f9cc70e90d6e2b894"
+ }
+}

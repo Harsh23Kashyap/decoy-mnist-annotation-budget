@@ -1,0 +1,28 @@
+# Structural numbers only. Everything else on the site comes from claims.json display_values.
+# Digit class names (MNIST labels, predictions and the digit a swatch shade encodes)
+4
+5
+6
+7
+8
+9
+# Test-file indices of the saved cases (identifiers in the MNIST test file, not results)
+49
+50
+62
+92
+115
+193
+281
+659
+# Chart axis ticks
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+# Citation: venue year, arXiv identifier and the CC BY license version
+2017
+1703
+4.0

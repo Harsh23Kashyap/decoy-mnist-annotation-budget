@@ -1,0 +1,6 @@
+# Third-party notices
+
+- src/upstream_rrr/decoy_mnist.py and src/upstream_rrr/multilayer_perceptron.py are verbatim copies from https://github.com/dtak/rrr at commit d83a16ee4a989ba47ef1b1a43acc5f528a899b1f. MIT License, Copyright (c) 2020 Data to Actionable Knowledge (DtAK) Lab; the full license text is in src/upstream_rrr/LICENSE. They are not edited; src/rrr_study.py supplies the import aliases they need under autograd 1.8.0.
+- website/ design review: the Unslop checklist (skills/unslop/SKILL.md and references/signs.md) by Damir Sokolovsky, https://github.com/heydamir/unslop at commit 620163e, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). It was used as a review reference for the site; no Unslop text or code is copied into the package. website/UNSLOP_REVIEW.md records the review.
+- Python packages (numpy, scipy, autograd, future, pytest and their dependencies) are installed from environment/uv.lock and site build packages (vite, typescript and their dependencies) from website/package-lock.json. None of their code is copied into this folder; each keeps its own license. Versions are in DATA_AND_LICENSES.md.
+- MNIST is not included. 12 test images from it, with the decoy swatch added, are stored in website/build/cases.json and the site data; its license is not confirmed (DATA_AND_LICENSES.md).

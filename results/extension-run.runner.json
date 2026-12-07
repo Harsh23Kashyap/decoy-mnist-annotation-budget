@@ -1,0 +1,28 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "failure_kept": false,
+ "progress": "results/extension/progress.jsonl",
+ "outputs": [
+  "results/extension/seed1-A0.npz",
+  "results/extension/receipts/seed1-A0.json.gz",
+  "results/extension/seed1-rrr.npz",
+  "results/extension/receipts/seed1-rrr.json.gz",
+  "results/extension/seed1-aug.npz",
+  "results/extension/receipts/seed1-aug.json.gz",
+  "results/extension/seed2-A0.npz",
+  "results/extension/receipts/seed2-A0.json.gz",
+  "results/extension/seed2-rrr.npz",
+  "results/extension/receipts/seed2-rrr.json.gz",
+  "results/extension/seed2-aug.npz",
+  "results/extension/receipts/seed2-aug.json.gz",
+  "results/extension/seed3-A0.npz",
+  "results/extension/receipts/seed3-A0.json.gz",
+  "results/extension/seed3-rrr.npz",
+  "results/extension/receipts/seed3-rrr.json.gz",
+  "results/extension/seed3-aug.npz",
+  "results/extension/receipts/seed3-aug.json.gz",
+  "results/extension-analysis.json",
+  "results/extension/receipts/analysis.json.gz"
+ ]
+}

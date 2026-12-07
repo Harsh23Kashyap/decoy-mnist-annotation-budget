@@ -1,0 +1,18 @@
+{
+ "base": "/decoy-mnist-annotation-budget/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": ["study127-bench"],
+ "colorSchemes": ["dark"],
+ "steps": [
+  {"name": "select test image 49", "actions": [{"click": "[data-case='49']"}], "expect": [{"text": ["#case-title", "Test image 49"]}, {"count": ["[data-case][aria-pressed='true']", 1]}]},
+  {"name": "compare penalty and no annotation", "actions": [{"select": ["#pair", "rrr-A0"]}], "expect": [{"text": ["#compare-line", "Penalty: right in 3 of 3 seeds.*No annotation: right in 0 of 3 seeds, swatch digit in 3 of 3"]}]},
+  {"name": "step through cases and pause", "actions": [{"click": "#reset"}, {"click": "#play"}, {"wait": 1900}, {"click": "#pause"}], "expect": [{"text": ["#playstate", "paused"]}, {"text": ["#case-title", "Test image 49"]}]},
+  {"name": "open methods and limits", "actions": [{"click": "#methods summary"}], "expect": [{"visible": "#methods ul"}]},
+  {"name": "open sources", "actions": [{"click": "#sources summary"}], "expect": [{"visible": "#sources a[href*='arxiv']"}]}
+ ],
+ "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#motion-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+ "export": {"before": [{"click": "[data-case='50']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+ "minTabStops": 8
+}

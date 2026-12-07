@@ -1,0 +1,41 @@
+{
+ "development_slice": "baseline-dev-2",
+ "n_dev": 5000,
+ "ordering_fullA_minus_A0": {
+  "n": 5000,
+  "accuracy_a": 0.9576,
+  "accuracy_b": 0.5576,
+  "difference": 0.4,
+  "ci95": [
+   0.3855652943765919,
+   0.4144347056234081
+  ],
+  "half_width": 0.014434705623408099,
+  "a_only_correct": 2078,
+  "b_only_correct": 78,
+  "discordant_fraction": 0.4312,
+  "mcnemar_p": 0.0
+ },
+ "baseline_minus_fullA": {
+  "n": 5000,
+  "accuracy_a": 0.9592,
+  "accuracy_b": 0.9576,
+  "difference": 0.0016,
+  "ci95": [
+   -0.004447207714812836,
+   0.007647207714812836
+  ],
+  "half_width": 0.006047207714812836,
+  "a_only_correct": 123,
+  "b_only_correct": 115,
+  "discordant_fraction": 0.0476,
+  "mcnemar_p": 0.6501056168839731
+ },
+ "planning_discordance": 0.4312,
+ "precision_floor_half_width": 0.02,
+ "cohort_size_rule": "smallest multiple of 1,000 with 1.96*sqrt(d/n) <= 0.02",
+ "cohort_size": 5000,
+ "half_width_at_cohort_d_planning": 0.018201302390122014,
+ "half_width_at_cohort_d_0.5": 0.01959963984540054,
+ "mde_80_power_at_cohort_d_0.5": 0.028015639845400543
+}

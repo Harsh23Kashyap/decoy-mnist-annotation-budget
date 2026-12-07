@@ -1,0 +1,742 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/progress.jsonl": "237703c7726d552f7ffb825bfa7a2d9bc2941678bb22ca1df12585ad3c5325be",
+  "results/extension/seed1-A0.npz": "66fb25e26ea6a8f16b3d5b09e0cdd6e9d444e1f000888619cf048da953e4f4b6",
+  "results/extension/seed1-aug.npz": "3496cce247dee0b2f0d52947543ad8a018f73197c4716602aa4949f14be5a7b8",
+  "results/extension/seed1-rrr.npz": "67fdde6eaace6d372403f7e22abb5c025cbf4e45d9fbe1475caacbefd44c5d08",
+  "results/extension/seed2-A0.npz": "d709869d109847ccc58159e9cb95b1ab21d7a91b5b178b1b0bcc1cb5cb64b337",
+  "results/extension/seed2-aug.npz": "a2855daccf7c3c29482a750a24883754c36282ef89210bc871673de98c4cfae4",
+  "results/extension/seed2-rrr.npz": "47f99531545076e48958c7a6c26821a21dacb66cdd678c1cb534682909e8f002",
+  "results/extension/seed3-A0.npz": "a7c486614f03fd8d959f9423d4e7153be982f3b76ee87f9b7a49ff380f409758",
+  "results/extension/seed3-aug.npz": "e7bf9b0af026d61c251bb58001d86c5d86a78573af8531d77d795217a92d09f9",
+  "results/extension/seed3-rrr.npz": "4d5f02488c64b3d0bf686190e683e8a7937c2af10d743154b6d939819f35f194",
+  "results/extension/receipts/analysis.json.gz": "b96efe8616f1f9dd51c485713e2c05246e8c2328c05d5556fd13e92139923b48",
+  "results/extension/receipts/seed1-A0.json.gz": "7649c19a79bf866e2e1633c350f07b56ce2b44df8190066f04f06dada6bae503",
+  "results/extension/receipts/seed1-aug.json.gz": "607a8da1db91d2b38e7b7f36857580b900360c46090f360b145acccc4dce9902",
+  "results/extension/receipts/seed1-rrr.json.gz": "5c42883b39ea9acca88c7c2698aa7bd2bc9d1223e707295f7d431ae87283cc61",
+  "results/extension/receipts/seed2-A0.json.gz": "5edd1bc5859d5dd97159c54c696a91fb12a74af125f359a0bb075f9a403acfda",
+  "results/extension/receipts/seed2-aug.json.gz": "98e6ba403f764d6915e9a4c3834937559495e210bc1d640a932ec7a3af46b71e",
+  "results/extension/receipts/seed2-rrr.json.gz": "a33316decd57a8e469c73570cf9571a4bdc4188e16f0536ddbd274c9e7a87900",
+  "results/extension/receipts/seed3-A0.json.gz": "2dda1477d3d97531b5225961f5ead61a20a635281c568b0ec08f8360fb3609d6",
+  "results/extension/receipts/seed3-aug.json.gz": "d66fff74297996390a351d097ec26ac83d301bcd1f7d503c56a82db01533826a",
+  "results/extension/receipts/seed3-rrr.json.gz": "4f318e1d1f29f54e75f16da6035cf653d4db6c1628fe53f1f110328ff150b054",
+  "results/extension-analysis.json": "e7690297584cf2606851ce9a84805b03897692d362a43e1c7c9dd5e1416964a6",
+  "results/extension-run.json": "74662c8dc1c71ddc5be1f7f4474b2d68e820bab70001c468bcd21360a4a55440",
+  "results/extension-run.runner.json": "03e03c515ebe1a64773c8f86a4c7a3b395a614df75dae97be78be7b1b112ea75",
+  "PROTOCOL.md": "37060b8efcba8668e2cae3ad981b7448479379b3351d147fd098c8fd370d9aad",
+  "cache/datasets/mnist/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+ },
+ "discrepancies": [
+  "PROTOCOL.md (Analysis plan) gives the Wald half-width with z = 1.96; the reported intervals use z = 1.9599639845400534. Largest bound difference over the 3 seeds: 2.10e-07. The classification is the same under both (checked)."
+ ],
+ "passed": true,
+ "checks": [
+  {
+   "name": "MNIST test label file sha256 matches SOURCES.md and FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "one output per seed and arm, nothing extra",
+   "ok": true,
+   "detail": "9 of 9 files: [(1, 'A0'), (1, 'aug'), (1, 'rrr'), (2, 'A0'), (2, 'aug'), (2, 'rrr'), (3, 'A0'), (3, 'aug'), (3, 'rrr')]"
+  },
+  {
+   "name": "seed 1 A0: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 1 A0: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 1 A0: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 A0: annotated rows are the protocol draw (RandomState(1001), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 rrr: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 1 rrr: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 1 rrr: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 rrr: annotated rows are the protocol draw (RandomState(1001), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 aug: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 1 aug: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 1 aug: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 aug: annotated rows are the protocol draw (RandomState(1001), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: arms scored on identical cohort indices and labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: rrr and aug share the same annotated rows in the same order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: difference equals rrr accuracy minus aug accuracy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 A0: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 2 A0: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 2 A0: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 A0: annotated rows are the protocol draw (RandomState(1002), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 rrr: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 2 rrr: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 2 rrr: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 rrr: annotated rows are the protocol draw (RandomState(1002), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 aug: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 2 aug: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 2 aug: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 aug: annotated rows are the protocol draw (RandomState(1002), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: arms scored on identical cohort indices and labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: rrr and aug share the same annotated rows in the same order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: difference equals rrr accuracy minus aug accuracy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 A0: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 3 A0: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 3 A0: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 A0: annotated rows are the protocol draw (RandomState(1003), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 rrr: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 3 rrr: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 3 rrr: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 rrr: annotated rows are the protocol draw (RandomState(1003), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 aug: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+   "ok": true,
+   "detail": "5000 of 5000 protocol indices present, sorted=True"
+  },
+  {
+   "name": "seed 3 aug: labels equal the MNIST test labels at the cohort indices",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "seed 3 aug: predictions are 5,000 classes in 0 to 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 aug: annotated rows are the protocol draw (RandomState(1003), 500 of training 0 to 49,999)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: arms scored on identical cohort indices and labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: rrr and aug share the same annotated rows in the same order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: difference equals rrr accuracy minus aug accuracy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "each model receipt exited 0 and its printed corner and other weight values equal the npz values",
+   "ok": true,
+   "detail": "9 receipts agree"
+  },
+  {
+   "name": "progress.jsonl has 9 rows, one per seed and arm, each with returncode 0",
+   "ok": true,
+   "detail": "9 rows"
+  },
+  {
+   "name": "extension-run.json: ran, exit 0, 10 receipts, every listed output exists",
+   "ok": true,
+   "detail": "20 outputs listed, 10 receipt files"
+  },
+  {
+   "name": "extension-run.runner.json sha256 equals runner_record_sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported per_seed covers exactly seeds 1, 2, 3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: n is 5,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: A0 cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.5430, reported 0.543"
+  },
+  {
+   "name": "seed 1: rrr cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.9374, reported 0.9374"
+  },
+  {
+   "name": "seed 1: aug cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.7626, reported 0.7626"
+  },
+  {
+   "name": "seed 1: difference matches the report",
+   "ok": true,
+   "detail": "recomputed 0.1748, reported 0.1748"
+  },
+  {
+   "name": "seed 1: discordant count matches the report",
+   "ok": true,
+   "detail": "recomputed 1000 (b 937, c 63), reported 1000"
+  },
+  {
+   "name": "seed 1: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+   "ok": true,
+   "detail": "recomputed [0.16339021616143268, 0.18620978383856734], reported [0.16339021616143268, 0.18620978383856734]"
+  },
+  {
+   "name": "seed 1: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+   "ok": true,
+   "detail": "z = 1.96 interval [0.16339000650012456, 0.18620999349987546], largest bound gap 2.096613081203902e-07"
+  },
+  {
+   "name": "seed 1: exact McNemar p matches the report",
+   "ok": true,
+   "detail": "recomputed 1.372565e-200, reported 1.3725651057186052e-200"
+  },
+  {
+   "name": "seed 1: A0 corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 1.386335, reported 1.386334991294998"
+  },
+  {
+   "name": "seed 1: rrr corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 0.078253, reported 0.07825346056149265"
+  },
+  {
+   "name": "seed 1: aug corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 1.170234, reported 1.1702342426145969"
+  },
+  {
+   "name": "seed 2: n is 5,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: A0 cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.5836, reported 0.5836"
+  },
+  {
+   "name": "seed 2: rrr cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.9194, reported 0.9194"
+  },
+  {
+   "name": "seed 2: aug cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.7706, reported 0.7706"
+  },
+  {
+   "name": "seed 2: difference matches the report",
+   "ok": true,
+   "detail": "recomputed 0.1488, reported 0.1488"
+  },
+  {
+   "name": "seed 2: discordant count matches the report",
+   "ok": true,
+   "detail": "recomputed 912 (b 828, c 84), reported 912"
+  },
+  {
+   "name": "seed 2: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+   "ok": true,
+   "detail": "recomputed [0.13770381453918745, 0.15989618546081252], reported [0.13770381453918745, 0.15989618546081252]"
+  },
+  {
+   "name": "seed 2: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+   "ok": true,
+   "detail": "z = 1.96 interval [0.13770361064042902, 0.15989638935957096], largest bound gap 2.0389875843296323e-07"
+  },
+  {
+   "name": "seed 2: exact McNemar p matches the report",
+   "ok": true,
+   "detail": "recomputed 1.636936e-154, reported 1.636935769867713e-154"
+  },
+  {
+   "name": "seed 2: A0 corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 1.265486, reported 1.2654856365118476"
+  },
+  {
+   "name": "seed 2: rrr corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 0.065068, reported 0.06506805382980843"
+  },
+  {
+   "name": "seed 2: aug corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 1.056181, reported 1.0561813517436456"
+  },
+  {
+   "name": "seed 3: n is 5,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: A0 cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.5918, reported 0.5918"
+  },
+  {
+   "name": "seed 3: rrr cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.9252, reported 0.9252"
+  },
+  {
+   "name": "seed 3: aug cohort accuracy matches the report",
+   "ok": true,
+   "detail": "recomputed 0.7694, reported 0.7694"
+  },
+  {
+   "name": "seed 3: difference matches the report",
+   "ok": true,
+   "detail": "recomputed 0.1558, reported 0.1558"
+  },
+  {
+   "name": "seed 3: discordant count matches the report",
+   "ok": true,
+   "detail": "recomputed 937 (b 858, c 79), reported 937"
+  },
+  {
+   "name": "seed 3: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+   "ok": true,
+   "detail": "recomputed [0.1446049725814563, 0.1669950274185437], reported [0.1446049725814563, 0.1669950274185437]"
+  },
+  {
+   "name": "seed 3: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+   "ok": true,
+   "detail": "z = 1.96 interval [0.14460476686642032, 0.16699523313357967], largest bound gap 2.0571503597799357e-07"
+  },
+  {
+   "name": "seed 3: exact McNemar p matches the report",
+   "ok": true,
+   "detail": "recomputed 4.206160e-166, reported 4.206160070384091e-166"
+  },
+  {
+   "name": "seed 3: A0 corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 1.353669, reported 1.353668751167286"
+  },
+  {
+   "name": "seed 3: rrr corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 0.081156, reported 0.08115604760072635"
+  },
+  {
+   "name": "seed 3: aug corner weight ratio matches the report",
+   "ok": true,
+   "detail": "recomputed 1.117154, reported 1.1171543066471368"
+  },
+  {
+   "name": "classification is the same with z = 1.96 and z = 1.959964",
+   "ok": true,
+   "detail": "supported and supported"
+  },
+  {
+   "name": "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals",
+   "ok": true,
+   "detail": "recomputed 0.1598, reported 0.1598"
+  },
+  {
+   "name": "classification matches the report",
+   "ok": true,
+   "detail": "recomputed supported, reported supported"
+  },
+  {
+   "name": "reported decision rules equal PROTOCOL.md (margin 0.05, tie 0.03, floor 20)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: seed 1 rrr rows shuffled (cohort, labels, predictions moved together)",
+   "rejected": true,
+   "failed_checks": [
+    "seed 1 rrr: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+    "seed 1: arms scored on identical cohort indices and labels",
+    "seed 1: difference equals rrr accuracy minus aug accuracy",
+    "seed 1: difference matches the report",
+    "seed 1: discordant count matches the report",
+    "seed 1: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+    "seed 1: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+    "seed 1: exact McNemar p matches the report",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals"
+   ]
+  },
+  {
+   "name": "reorder: seed 1 rrr predictions shuffled against their labels",
+   "rejected": true,
+   "failed_checks": [
+    "seed 1: rrr cohort accuracy matches the report",
+    "seed 1: difference matches the report",
+    "seed 1: discordant count matches the report",
+    "seed 1: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+    "seed 1: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+    "seed 1: exact McNemar p matches the report",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals",
+    "classification matches the report"
+   ]
+  },
+  {
+   "name": "score change: one correct seed 1 rrr prediction set to a wrong class",
+   "rejected": true,
+   "failed_checks": [
+    "seed 1: rrr cohort accuracy matches the report",
+    "seed 1: difference matches the report",
+    "seed 1: discordant count matches the report",
+    "seed 1: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+    "seed 1: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+    "seed 1: exact McNemar p matches the report",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals"
+   ]
+  },
+  {
+   "name": "membership change: one seed 2 aug cohort image swapped for a test image outside the cohort, MNIST label kept consistent",
+   "rejected": true,
+   "failed_checks": [
+    "seed 2 aug: cohort equals the protocol rule (RandomState(20261202), 5,000 of 10,000, sorted)",
+    "seed 2: arms scored on identical cohort indices and labels",
+    "seed 2: difference equals rrr accuracy minus aug accuracy",
+    "seed 2: difference matches the report",
+    "seed 2: discordant count matches the report",
+    "seed 2: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+    "seed 2: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+    "seed 2: exact McNemar p matches the report",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals"
+   ]
+  },
+  {
+   "name": "label flip: one seed 3 A0 label changed",
+   "rejected": true,
+   "failed_checks": [
+    "seed 3 A0: labels equal the MNIST test labels at the cohort indices",
+    "seed 3: arms scored on identical cohort indices and labels",
+    "seed 3: A0 cohort accuracy matches the report"
+   ]
+  },
+  {
+   "name": "swap the rrr and aug predictions in seed 1",
+   "rejected": true,
+   "failed_checks": [
+    "seed 1: rrr cohort accuracy matches the report",
+    "seed 1: aug cohort accuracy matches the report",
+    "seed 1: difference matches the report",
+    "seed 1: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+    "seed 1: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals",
+    "classification matches the report"
+   ]
+  },
+  {
+   "name": "shuffle labels in seed 2 (same permutation for all arms)",
+   "rejected": true,
+   "failed_checks": [
+    "seed 2 A0: labels equal the MNIST test labels at the cohort indices",
+    "seed 2 rrr: labels equal the MNIST test labels at the cohort indices",
+    "seed 2 aug: labels equal the MNIST test labels at the cohort indices",
+    "seed 2: A0 cohort accuracy matches the report",
+    "seed 2: rrr cohort accuracy matches the report",
+    "seed 2: aug cohort accuracy matches the report",
+    "seed 2: difference matches the report",
+    "seed 2: discordant count matches the report",
+    "seed 2: reported Wald 95% interval equals the recomputed one with z = 1.959964 (unrounded quantile)",
+    "seed 2: reported interval within 1e-6 of the PROTOCOL.md z = 1.96 interval, lower bound on the same side of 0",
+    "seed 2: exact McNemar p matches the report",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals",
+    "classification matches the report"
+   ]
+  },
+  {
+   "name": "drop seed 3",
+   "rejected": true,
+   "failed_checks": [
+    "one output per seed and arm, nothing extra",
+    "seed 3: all arms present",
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals",
+    "classification matches the report"
+   ]
+  },
+  {
+   "name": "corner weight mean square of seed 1 aug halved",
+   "rejected": true,
+   "failed_checks": [
+    "each model receipt exited 0 and its printed corner and other weight values equal the npz values",
+    "seed 1: aug corner weight ratio matches the report"
+   ]
+  },
+  {
+   "name": "one annotated row of seed 1 aug replaced",
+   "rejected": true,
+   "failed_checks": [
+    "seed 1 aug: annotated rows are the protocol draw (RandomState(1001), 500 of training 0 to 49,999)",
+    "seed 1: rrr and aug share the same annotated rows in the same order"
+   ]
+  },
+  {
+   "name": "reported primary endpoint raised by 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint (mean over 3 seeds of rrr minus aug) matches the report to 4 decimals"
+   ]
+  },
+  {
+   "name": "reported seed 2 discordant count raised by 1",
+   "rejected": true,
+   "failed_checks": [
+    "seed 2: discordant count matches the report"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.1598,
+  "outcome": "supported",
+  "seeds_meeting_target": 3,
+  "seeds_ratio_rrr_below_aug": 3,
+  "train_accuracy_range": [
+   0.9929,
+   0.99808
+  ],
+  "per_seed": [
+   {
+    "n": 5000,
+    "b": 937,
+    "c": 63,
+    "discordant": 1000,
+    "difference": 0.1748,
+    "ci95": [
+     0.16339000650012456,
+     0.18620999349987546
+    ],
+    "ci95_exact_z": [
+     0.16339021616143268,
+     0.18620978383856734
+    ],
+    "mcnemar_p": 1.3725651057185678e-200,
+    "seed": 1,
+    "accuracy": {
+     "A0": 0.543,
+     "rrr": 0.9374,
+     "aug": 0.7626
+    },
+    "ratio_A0": 1.386334991294998,
+    "ratio_rrr": 0.07825346056149265,
+    "ratio_aug": 1.1702342426145969,
+    "train_accuracy": {
+     "A0": 0.99768,
+     "rrr": 0.99546,
+     "aug": 0.99598
+    }
+   },
+   {
+    "n": 5000,
+    "b": 828,
+    "c": 84,
+    "discordant": 912,
+    "difference": 0.1488,
+    "ci95": [
+     0.13770361064042902,
+     0.15989638935957096
+    ],
+    "ci95_exact_z": [
+     0.13770381453918745,
+     0.15989618546081252
+    ],
+    "mcnemar_p": 1.6369357698678036e-154,
+    "seed": 2,
+    "accuracy": {
+     "A0": 0.5836,
+     "rrr": 0.9194,
+     "aug": 0.7706
+    },
+    "ratio_A0": 1.2654856365118476,
+    "ratio_rrr": 0.06506805382980843,
+    "ratio_aug": 1.0561813517436456,
+    "train_accuracy": {
+     "A0": 0.99808,
+     "rrr": 0.9929,
+     "aug": 0.99568
+    }
+   },
+   {
+    "n": 5000,
+    "b": 858,
+    "c": 79,
+    "discordant": 937,
+    "difference": 0.1558,
+    "ci95": [
+     0.14460476686642032,
+     0.16699523313357967
+    ],
+    "ci95_exact_z": [
+     0.1446049725814563,
+     0.1669950274185437
+    ],
+    "mcnemar_p": 4.206160070383707e-166,
+    "seed": 3,
+    "accuracy": {
+     "A0": 0.5918,
+     "rrr": 0.9252,
+     "aug": 0.7694
+    },
+    "ratio_A0": 1.353668751167286,
+    "ratio_rrr": 0.08115604760072635,
+    "ratio_aug": 1.1171543066471368,
+    "train_accuracy": {
+     "A0": 0.99598,
+     "rrr": 0.99408,
+     "aug": 0.99502
+    }
+   }
+  ]
+ },
+ "not_checked": [
+  "training code line by line (PROTOCOL.md, Validation scope)",
+  "first-layer weights themselves: only their mean squares are stored, so the ratio is recomputed from those"
+ ]
+}

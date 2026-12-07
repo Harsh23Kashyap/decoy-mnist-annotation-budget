@@ -1,0 +1,18 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T02:58:23+0530",
+ "files": {
+  "PROTOCOL.md": "37060b8efcba8668e2cae3ad981b7448479379b3351d147fd098c8fd370d9aad",
+  "environment/pyproject.toml": "bd0eb6bc4417e7274151a045caffe2c7374f10a3e4dffe97547b213213211714",
+  "environment/requirements.lock.txt": "7541c4587773159828c03d65a1ca9d59116c0883d2a34c5f59ba1059996c8539",
+  "environment/uv.lock": "440719697d46d21167c9894c73b93812f92e4bdae1394a0ee23f372d6a552ddb",
+  "scripts/analyze_extension.py": "0dd181117af34642cd279da3604b79b5a0df96751e47ced44ef3f921cdba97e2",
+  "scripts/run_extension.py": "e41c3bd0a57251b83a79ee4f5bf57f0e6e615470029e9c800976304703296f45",
+  "scripts/train_one.py": "b6629448dca337c718842226d795e2e74ff1120b82061bd7837602e583a0bd02",
+  "src/rrr_study.py": "76773015822c84029de4cc65cbb205fa2e60c93fd9722cca2dd257f75e472ddf",
+  "src/stats.py": "18e5359449285605c98358151005f5b3ec88256f468950a79e2662b41b4c2b15",
+  "src/upstream_rrr/decoy_mnist.py": "efecf15f8df4d68613f696b171c59ae68666d2d150e9d852219eb4afafe0a60d",
+  "src/upstream_rrr/multilayer_perceptron.py": "0cff32c1d1ab70e524e744fd6680479d20dee3e889084d9b0417ced179367cb7",
+  "tests/test_extension.py": "c369d43ebd6bc8d19c252fe650d34708e2288271eed781a025f8c8c4e7d0b1aa"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "With 500 of 50,000 training images annotated, the input-gradient penalty beat re-shading the same 500 images by 0.1598 test accuracy, averaged over 3 seeds and scored on 5,000 Decoy MNIST test images.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-analysis.json#/primary_endpoint", "results/extension-validation.json#/recomputed/primary_endpoint", "PROTOCOL.md#Primary endpoint"],
+   "display_values": ["500", "50,000", "0.1598", "3", "5,000"]
+  },
+  {
+   "id": "C2",
+   "text": "The gap was 0.1748 (95% interval 0.1634 to 0.1862), 0.1488 (0.1377 to 0.1599) and 0.1558 (0.1446 to 0.1670) in seeds 1, 2 and 3, so the sealed target of at least 0.05 with the interval above 0 was met in 3 of 3 seeds.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-analysis.json#/per_seed", "results/extension-validation.json#/recomputed/per_seed", "results/extension-validation.json#/recomputed/seeds_meeting_target"],
+   "display_values": ["0.1748", "95", "0.1634", "0.1862", "0.1488", "0.1377", "0.1599", "0.1558", "0.1446", "0.1670", "1", "2", "3", "0.05", "0"]
+  },
+  {
+   "id": "C3",
+   "text": "Test accuracy in seeds 1, 2 and 3: penalty 0.9374, 0.9194 and 0.9252; re-shading 0.7626, 0.7706 and 0.7694; no annotation 0.5430, 0.5836 and 0.5918.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-analysis.json#/per_seed/0/accuracy", "results/extension-analysis.json#/per_seed/1/accuracy", "results/extension-analysis.json#/per_seed/2/accuracy", "results/extension-validation.json#/recomputed/per_seed"],
+   "display_values": ["1", "2", "3", "0.9374", "0.9194", "0.9252", "0.7626", "0.7706", "0.7694", "0.5430", "0.5836", "0.5918"]
+  },
+  {
+   "id": "C4",
+   "text": "The corner weight ratio was 0.078, 0.065 and 0.081 under the penalty, against 1.170, 1.056 and 1.117 under re-shading and 1.386, 1.265 and 1.354 with no annotation.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-analysis.json#/per_seed", "results/extension-validation.json#/recomputed/seeds_ratio_rrr_below_aug"],
+   "display_values": ["0.078", "0.065", "0.081", "1.170", "1.056", "1.117", "1.386", "1.265", "1.354"]
+  },
+  {
+   "id": "C5",
+   "text": "Re-shading alone scored 0.1776 to 0.2196 above the model with no annotation in each seed, so it removed part of the decoy, less than the penalty did.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-analysis.json#/per_seed", "results/extension-validation.json#/recomputed/per_seed"],
+   "display_values": ["0.1776", "0.2196"]
+  },
+  {
+   "id": "C6",
+   "text": "Each seed's 95% interval has a half-width of 0.0111 to 0.0114, below the precision floor of 0.02 fixed before the run.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-analysis.json#/per_seed", "results/power-check.json#/precision_floor_half_width"],
+   "display_values": ["95", "0.0111", "0.0114", "0.02"]
+  },
+  {
+   "id": "C7",
+   "text": "All 9 models fit their training images, with training accuracy from 0.9929 to 0.9981.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-validation.json#/recomputed/train_accuracy_range"],
+   "display_values": ["9", "0.9929", "0.9981"]
+  },
+  {
+   "id": "C8",
+   "text": "A separately written validator passed 92 of 92 checks and rejected 12 of 12 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-validation.json#/passed", "results/extension-validation.json#/checks", "results/extension-validation.json#/corruption_tests"],
+   "display_values": ["92", "12"]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun of seed 1 gave the same 5,000 of 5,000 predictions in each of the 3 arms, in the same locked environment rather than a fresh build.",
+   "label": "clean rerun",
+   "evidence": ["results/rerun.json#/matched", "results/rerun.json#/deviation_from_protocol"],
+   "display_values": ["1", "5,000", "3"]
+  },
+  {
+   "id": "C10",
+   "text": "Before the study, a retrain on 5,000 development images from the training file scored 0.5576 with no annotation, 0.9576 with every image annotated and 0.9592 on plain MNIST, against 0.5155, 0.9607 and 0.9611 in the authors' released notebook.",
+   "label": "actual local execution",
+   "evidence": ["BASELINE_FIDELITY.md#Verdict", "results/power-check.json#/ordering_fullA_minus_A0", "results/power-check.json#/baseline_minus_fullA"],
+   "display_values": ["5,000", "0.5576", "0.9576", "0.9592", "0.5155", "0.9607", "0.9611"]
+  },
+  {
+   "id": "C11",
+   "text": "Not run: a rerun from a freshly built environment, reruns of seeds 2 and 3, augmentation with several re-shaded copies, other annotation fractions and the other 5,000 test images.",
+   "label": "unrun",
+   "evidence": ["PROTOCOL.md#Unrun", "results/rerun.json#/deviation_from_protocol"],
+   "display_values": ["2", "3", "5,000"]
+  }
+ ]
+}
