@@ -265,13 +265,13 @@ function render(data: Study): void {
   });
 
   const motionRow = el("div", { class: "controls", id: "motion-row" }, play, pauseBtn, reset);
-  const motionNote = el("p", { class: "note", id: "motion-note" }, "Playback is off because reduced motion is set; pick a case from the list.");
+  const motionNote = el("p", { class: "note", id: "motion-note" }, "Choose a case from the list. Automatic playback is off.");
   const syncMotion = () => { motionRow.hidden = reducedMotion.matches; playState.hidden = reducedMotion.matches; motionNote.hidden = !reducedMotion.matches; };
   reducedMotion.addEventListener("change", syncMotion);
   syncMotion();
 
   const bench = el("section", { id: "bench", "aria-labelledby": "bench-h" },
-    el("h2", { id: "bench-h" }, "Case bench: saved test images from the extension runs, seeds 1 to 3"),
+    el("h2", { id: "bench-h" }, "Compare saved predictions from seeds 1 to 3"),
     el("p", {}, "Each case is a test image the models scored, checked against the stored predictions: the first 3 cohort images in each of four seed 1 outcome groups."),
     el("div", { class: "bench" },
       el("div", { class: "bench-list" }, casePick, list, motionRow, playState, motionNote),
