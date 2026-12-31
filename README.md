@@ -1,5 +1,7 @@
 # Decoy MNIST with 1% of training images annotated
 
+[Study website](https://harsh23kashyap.github.io/decoy-mnist-annotation-budget/)
+
 An independent study of "Right for the Right Reasons: Training Differentiable Models by Constraining their Explanations" (Ross, Hughes and Doshi-Velez, IJCAI 2017, arXiv 1703.03717v2); not affiliated with or endorsed by its authors. Built by Harsh Kashyap.
 
 ## Question
