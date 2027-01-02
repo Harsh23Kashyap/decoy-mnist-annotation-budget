@@ -116,7 +116,19 @@ function chart(data: Study): HTMLElement {
   });
   const region = el("div", { class: "scroll-region chart-frame", role: "region", "aria-label": "Accuracy chart", tabindex: "0" });
   region.append(root);
-  return region;
+  const compact = el("div", { class: "compact-accuracy" },
+    el("p", { class: "note" }, "Test accuracy on the same 5,000 images. All bars use a 0 to 1 scale."),
+    ...data.per_seed.map((row) => el("section", { "aria-label": `Seed ${row.seed}` },
+      el("p", { class: "seed-label" }, `Seed ${row.seed}`),
+      ...legend.map(([arm, name]) => {
+        const accuracy = row.accuracy[arm];
+        return el("div", { class: "accuracy-row" },
+          el("span", {}, name),
+          el("span", { class: "accuracy-track", "aria-hidden": "true" },
+            el("span", { class: `accuracy-bar ${arm}`, style: `width: ${accuracy * 100}%` })),
+          el("span", { class: "accuracy-number" }, f4(accuracy)));
+      }))));
+  return el("div", {}, region, compact);
 }
 
 function mark(arm: Arm, cx: number, cy: number): SVGElement {

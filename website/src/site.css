@@ -77,6 +77,26 @@ figcaption { font-size: 0.9375rem; color: var(--text-2); margin-top: 0.75rem; }
 
 .chart-figure { margin: 1.5rem 0 1rem; padding: 12px; background: var(--surface); border: 1px solid var(--hair); border-radius: 12px; }
 .chart-frame svg { display: block; width: 100%; max-width: 60rem; min-width: 37.5rem; height: auto; margin: 0 auto; }
+.compact-accuracy { display: none; }
+@media (max-width: 44rem) {
+  .chart-frame { display: none; }
+  .compact-accuracy { display: grid; gap: 0.875rem; }
+  .compact-accuracy p { margin: 0; }
+  .compact-accuracy .seed-label { font-weight: 700; }
+  .accuracy-row {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr) 3.5rem;
+    gap: 0.5rem;
+    align-items: center;
+    margin-top: 0.35rem;
+    font-size: 0.875rem;
+  }
+  .accuracy-track { background: var(--hair); height: 0.5rem; border-radius: 0.25rem; }
+  .accuracy-bar { display: block; height: 100%; background: var(--muted); border-radius: inherit; }
+  .accuracy-bar.A0 { border: 1px solid var(--muted); background: transparent; }
+  .accuracy-bar.rrr { background: var(--accent); }
+  .accuracy-number { font-family: var(--mono); text-align: right; }
+}
 .chart .grid { stroke: var(--hair); stroke-width: 1; }
 .chart .tick, .chart .value { font-family: var(--mono); font-size: 13px; fill: var(--muted); font-variant-numeric: tabular-nums; }
 .chart .row, .chart .legend { font-family: var(--sans); font-size: 13px; fill: var(--text); }
