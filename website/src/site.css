@@ -97,6 +97,12 @@ figcaption { font-size: 0.9375rem; color: var(--text-2); margin-top: 0.75rem; }
   .accuracy-bar.rrr { background: var(--accent); }
   .accuracy-number { font-family: var(--mono); text-align: right; }
 }
+@media (max-width: 22rem) {
+  .accuracy-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .accuracy-row > :first-child { overflow-wrap: anywhere; }
+  .accuracy-track { grid-column: 1 / -1; grid-row: 2; }
+  .accuracy-number { grid-column: 2; grid-row: 1; }
+}
 .chart .grid { stroke: var(--hair); stroke-width: 1; }
 .chart .tick, .chart .value { font-family: var(--mono); font-size: 13px; fill: var(--muted); font-variant-numeric: tabular-nums; }
 .chart .row, .chart .legend { font-family: var(--sans); font-size: 13px; fill: var(--text); }
